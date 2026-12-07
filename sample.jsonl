@@ -1,0 +1,8 @@
+{"path":"/api/orders","status":200,"durationMs":72}
+{"path":"/api/catalog?limit=10","status":200,"durationMs":41}
+{"path":"/api/orders","status":503,"durationMs":1200}
+{"path":"/api/orders","status":200,"durationMs":81}
+{"path":"/api/catalog?limit=20","status":500,"durationMs":640}
+{"path":"/favicon.ico","status":404,"durationMs":6}
+{"path":"/health","status":204,"durationMs":2}
+upstream log rotation
