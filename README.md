@@ -13,6 +13,12 @@ node --test
 
 In PowerShell, pipe a file with `Get-Content sample.jsonl | node cli.js --json`. To use the shorter `logtally` command locally, run `npm link` from this directory.
 
+## How to use
+
+Open the [browser demo](https://arxneon.github.io/logtally.html) and choose **Load sample**. Set **Minimum HTTP status** to `400` and select **Analyze** to see the matching requests and the breakdown by route. The equivalent command is `node cli.js --min-status 400 sample.jsonl`.
+
+![Load sample logs, filter for status 400 and above, and read the route summary](https://arxneon.github.io/logtally-guide.gif)
+
 ## Input and output
 
 Each nonempty input line contains one object with a `path` beginning with `/`, an integer HTTP `status` from 100 to 599, and a nonnegative numeric `durationMs`. Blank lines are ignored. Malformed lines count toward `skipped`. The minimum-status threshold applies only to valid records. Server errors are statuses 500–599.
